@@ -13,7 +13,7 @@
   "urgent": false,
   "deliverable": "document",
   "tokenEstimate": "medium",
-  "status": "open",
+  "status": "review",
   "context": "Collision records, publisher-anonymised to street level; low residual PII, document carefully. Publisher: UK Department for Transport. Source license: OGL v3.0 (first-pass: permits derivatives — confirm at the gate). Candidate catalog id: cat-transport-002.",
   "objective": "Produce a documentation datasheet for \"Road Safety Data (STATS19)\": a data dictionary, provenance + attribution, a license record, a Datasheet-for-Datasets writeup, Croissant metadata, and a small validation script. Documentation only — never host, transform, or republish the data.",
   "acceptanceCriteria": [

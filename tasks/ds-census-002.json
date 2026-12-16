@@ -13,7 +13,7 @@
   "urgent": false,
   "deliverable": "document",
   "tokenEstimate": "medium",
-  "status": "open",
+  "status": "review",
   "context": "Aggregated census tables; OGL, but field semantics and geography levels are confusing to reusers. Publisher: UK Office for National Statistics (ONS). Source license: OGL v3.0 (first-pass: permits derivatives — confirm at the gate). Candidate catalog id: cat-census-002.",
   "objective": "Produce a documentation datasheet for \"Census 2021 (England & Wales)\": a data dictionary, provenance + attribution, a license record, a Datasheet-for-Datasets writeup, Croissant metadata, and a small validation script. Documentation only — never host, transform, or republish the data.",
   "acceptanceCriteria": [

@@ -13,7 +13,7 @@
   "urgent": false,
   "deliverable": "document",
   "tokenEstimate": "medium",
-  "status": "open",
+  "status": "review",
   "context": "Corrections/courts/victimization statistics; aggregated, public domain. Publisher: US Bureau of Justice Statistics. Source license: US-gov public domain (first-pass: permits derivatives — confirm at the gate). Candidate catalog id: cat-justice-003.",
   "objective": "Produce a documentation datasheet for \"Bureau of Justice Statistics data\": a data dictionary, provenance + attribution, a license record, a Datasheet-for-Datasets writeup, Croissant metadata, and a small validation script. Documentation only — never host, transform, or republish the data.",
   "acceptanceCriteria": [

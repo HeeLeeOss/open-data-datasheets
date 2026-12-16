@@ -13,7 +13,7 @@
   "urgent": false,
   "deliverable": "document",
   "tokenEstimate": "medium",
-  "status": "open",
+  "status": "review",
   "context": "Cartographer-friendly global boundaries; public domain, ideal low-risk pilot candidate. Publisher: Natural Earth. Source license: Public domain (first-pass: permits derivatives — confirm at the gate). Candidate catalog id: cat-geo-002.",
   "objective": "Produce a documentation datasheet for \"Natural Earth vector/raster\": a data dictionary, provenance + attribution, a license record, a Datasheet-for-Datasets writeup, Croissant metadata, and a small validation script. Documentation only — never host, transform, or republish the data.",
   "acceptanceCriteria": [

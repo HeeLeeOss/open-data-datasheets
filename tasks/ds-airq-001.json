@@ -13,7 +13,7 @@
   "urgent": false,
   "deliverable": "document",
   "tokenEstimate": "medium",
-  "status": "open",
+  "status": "review",
   "context": "Aggregated global station readings; CC-BY, strong civic-tech reuse, uneven station metadata. Publisher: OpenAQ. Source license: CC-BY-4.0 (first-pass: permits derivatives — confirm at the gate). Candidate catalog id: cat-airq-001.",
   "objective": "Produce a documentation datasheet for \"OpenAQ global air-quality measurements\": a data dictionary, provenance + attribution, a license record, a Datasheet-for-Datasets writeup, Croissant metadata, and a small validation script. Documentation only — never host, transform, or republish the data.",
   "acceptanceCriteria": [

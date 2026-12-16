@@ -13,7 +13,7 @@
   "urgent": false,
   "deliverable": "document",
   "tokenEstimate": "medium",
-  "status": "open",
+  "status": "review",
   "context": "Official UK results/registration data under OGL. Publisher: UK Electoral Commission. Source license: OGL v3.0 (first-pass: permits derivatives — confirm at the gate). Candidate catalog id: cat-elections-002.",
   "objective": "Produce a documentation datasheet for \"UK election results\": a data dictionary, provenance + attribution, a license record, a Datasheet-for-Datasets writeup, Croissant metadata, and a small validation script. Documentation only — never host, transform, or republish the data.",
   "acceptanceCriteria": [

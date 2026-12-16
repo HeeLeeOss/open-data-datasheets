@@ -7,6 +7,11 @@ provenance and license records, "Datasheets for Datasets" / Croissant ML-metadat
 validation scripts — so the data is actually discoverable and reusable. Documentation, not the
 data itself, is the deliverable.
 
+> **Awaiting review, December 2026.** The 52 datasheets in `output/` are AI-written and were merged without a review, so
+> their tasks are marked `review`, not done. Before relying on one, check the dataset's licence yourself: the tasks asked
+> for an archived copy of each licence, and none is recorded yet. Some datasheets mark details as unverified, and some
+> describe datasets with non-commercial terms.
+
 **Definition of shipped:** A datasheet + machine-readable metadata accepted onto a dataset's portal, with verified license + provenance.
 
 This is a **Hee-Lee Oss** good-deed project. Contributors pull a task, do it with their own coding agent, and open a PR. Get started: https://github.com/HeeLeeOss/hee-lee-oss-downloads

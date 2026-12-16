@@ -13,7 +13,7 @@
   "urgent": false,
   "deliverable": "document",
   "tokenEstimate": "medium",
-  "status": "open",
+  "status": "review",
   "context": "Annual authoritative carbon-budget release; complex provenance ideal for a datasheet. Publisher: Global Carbon Project. Source license: CC-BY-4.0 (first-pass: permits derivatives — confirm at the gate). Candidate catalog id: cat-climate-005.",
   "objective": "Produce a documentation datasheet for \"Global Carbon Budget\": a data dictionary, provenance + attribution, a license record, a Datasheet-for-Datasets writeup, Croissant metadata, and a small validation script. Documentation only — never host, transform, or republish the data.",
   "acceptanceCriteria": [

@@ -13,7 +13,7 @@
   "urgent": false,
   "deliverable": "document",
   "tokenEstimate": "medium",
-  "status": "open",
+  "status": "review",
   "context": "Authoritative global population estimates/projections; permissive IGO licence. Publisher: UN DESA, Population Division. Source license: CC-BY-3.0 IGO (first-pass: permits derivatives — confirm at the gate). Candidate catalog id: cat-census-004.",
   "objective": "Produce a documentation datasheet for \"World Population Prospects (WPP)\": a data dictionary, provenance + attribution, a license record, a Datasheet-for-Datasets writeup, Croissant metadata, and a small validation script. Documentation only — never host, transform, or republish the data.",
   "acceptanceCriteria": [
