@@ -13,7 +13,7 @@
   "urgent": false,
   "deliverable": "document",
   "tokenEstimate": "medium",
-  "status": "open",
+  "status": "review",
   "context": "National energy balances under OGL; reusers struggle with unit/category definitions. Publisher: UK DESNZ via data.gov.uk. Source license: OGL v3.0 (first-pass: permits derivatives — confirm at the gate). Candidate catalog id: cat-energy-004.",
   "objective": "Produce a documentation datasheet for \"UK energy statistics (DUKES etc.)\": a data dictionary, provenance + attribution, a license record, a Datasheet-for-Datasets writeup, Croissant metadata, and a small validation script. Documentation only — never host, transform, or republish the data.",
   "acceptanceCriteria": [

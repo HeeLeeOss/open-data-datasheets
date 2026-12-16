@@ -13,7 +13,7 @@
   "urgent": false,
   "deliverable": "document",
   "tokenEstimate": "medium",
-  "status": "open",
+  "status": "review",
   "context": "Granular US ag census/survey data; public domain, intimidating dimensionality. Publisher: USDA National Agricultural Statistics Service. Source license: US-gov public domain (first-pass: permits derivatives — confirm at the gate). Candidate catalog id: cat-agri-002.",
   "objective": "Produce a documentation datasheet for \"NASS Quick Stats\": a data dictionary, provenance + attribution, a license record, a Datasheet-for-Datasets writeup, Croissant metadata, and a small validation script. Documentation only — never host, transform, or republish the data.",
   "acceptanceCriteria": [

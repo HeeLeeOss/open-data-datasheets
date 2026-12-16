@@ -13,7 +13,7 @@
   "urgent": false,
   "deliverable": "document",
   "tokenEstimate": "medium",
-  "status": "open",
+  "status": "review",
   "context": "Authoritative US geographies; public domain, heavily reused, dense field codes. Publisher: US Census Bureau. Source license: US-gov public domain (first-pass: permits derivatives — confirm at the gate). Candidate catalog id: cat-geo-004.",
   "objective": "Produce a documentation datasheet for \"TIGER/Line shapefiles\": a data dictionary, provenance + attribution, a license record, a Datasheet-for-Datasets writeup, Croissant metadata, and a small validation script. Documentation only — never host, transform, or republish the data.",
   "acceptanceCriteria": [

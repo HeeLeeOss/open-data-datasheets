@@ -13,7 +13,7 @@
   "urgent": false,
   "deliverable": "document",
   "tokenEstimate": "medium",
-  "status": "open",
+  "status": "review",
   "context": "National budget data under an explicitly derivative-permitting open licence; good non-anglophone exemplar. Publisher: France — data.gouv.fr / DGFiP. Source license: Licence Ouverte / Etalab 2.0 (first-pass: permits derivatives — confirm at the gate). Candidate catalog id: cat-budget-004.",
   "objective": "Produce a documentation datasheet for \"Budget de l'État (PLF / execution data)\": a data dictionary, provenance + attribution, a license record, a Datasheet-for-Datasets writeup, Croissant metadata, and a small validation script. Documentation only — never host, transform, or republish the data.",
   "acceptanceCriteria": [

@@ -13,7 +13,7 @@
   "urgent": false,
   "deliverable": "document",
   "tokenEstimate": "medium",
-  "status": "open",
+  "status": "review",
   "context": "Reference sequences are public domain; exclude consented human-subject genomic micro-data. Publisher: US NCBI / NIH. Source license: US-gov public domain (first-pass: permits derivatives — confirm at the gate). Candidate catalog id: cat-science-005.",
   "objective": "Produce a documentation datasheet for \"GenBank sequence database\": a data dictionary, provenance + attribution, a license record, a Datasheet-for-Datasets writeup, Croissant metadata, and a small validation script. Documentation only — never host, transform, or republish the data.",
   "acceptanceCriteria": [

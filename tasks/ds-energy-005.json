@@ -13,7 +13,7 @@
   "urgent": false,
   "deliverable": "document",
   "tokenEstimate": "medium",
-  "status": "open",
+  "status": "review",
   "context": "Widely reused global electricity dataset; CC-BY, clear attribution model. Publisher: Ember. Source license: CC-BY-4.0 (first-pass: permits derivatives — confirm at the gate). Candidate catalog id: cat-energy-005.",
   "objective": "Produce a documentation datasheet for \"Ember electricity & power-sector data\": a data dictionary, provenance + attribution, a license record, a Datasheet-for-Datasets writeup, Croissant metadata, and a small validation script. Documentation only — never host, transform, or republish the data.",
   "acceptanceCriteria": [

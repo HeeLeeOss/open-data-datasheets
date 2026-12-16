@@ -13,7 +13,7 @@
   "urgent": false,
   "deliverable": "document",
   "tokenEstimate": "medium",
-  "status": "open",
+  "status": "review",
   "context": "Line-item public spending across UK central government; canonical OGL example, poorly documented per-department. Publisher: UK Government departments via data.gov.uk. Source license: OGL v3.0 (first-pass: permits derivatives — confirm at the gate). Candidate catalog id: cat-budget-001.",
   "objective": "Produce a documentation datasheet for \"Spending over £25,000 (departmental transparency)\": a data dictionary, provenance + attribution, a license record, a Datasheet-for-Datasets writeup, Croissant metadata, and a small validation script. Documentation only — never host, transform, or republish the data.",
   "acceptanceCriteria": [

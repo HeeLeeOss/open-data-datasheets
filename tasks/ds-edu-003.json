@@ -13,7 +13,7 @@
   "urgent": false,
   "deliverable": "document",
   "tokenEstimate": "medium",
-  "status": "open",
+  "status": "review",
   "context": "Cross-country education data; CC-BY per World Bank licensing. Publisher: World Bank. Source license: CC-BY-4.0 (first-pass: permits derivatives — confirm at the gate). Candidate catalog id: cat-edu-003.",
   "objective": "Produce a documentation datasheet for \"EdStats education indicators\": a data dictionary, provenance + attribution, a license record, a Datasheet-for-Datasets writeup, Croissant metadata, and a small validation script. Documentation only — never host, transform, or republish the data.",
   "acceptanceCriteria": [

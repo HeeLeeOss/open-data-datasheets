@@ -13,7 +13,7 @@
   "urgent": false,
   "deliverable": "document",
   "tokenEstimate": "medium",
-  "status": "open",
+  "status": "review",
   "context": "Tidy global energy dataset; CC-BY on OWID-compiled data. Publisher: Our World in Data. Source license: CC-BY-4.0 (first-pass: permits derivatives — confirm at the gate). Candidate catalog id: cat-energy-003.",
   "objective": "Produce a documentation datasheet for \"Energy datasets\": a data dictionary, provenance + attribution, a license record, a Datasheet-for-Datasets writeup, Croissant metadata, and a small validation script. Documentation only — never host, transform, or republish the data.",
   "acceptanceCriteria": [

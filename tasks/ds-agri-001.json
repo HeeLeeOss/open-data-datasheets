@@ -13,7 +13,7 @@
   "urgent": false,
   "deliverable": "document",
   "tokenEstimate": "medium",
-  "status": "open",
+  "status": "review",
   "context": "Global food & agriculture statistics; FAO relicensed to CC-BY-4.0 IGO (2020). Publisher: FAO (UN Food and Agriculture Organization). Source license: CC-BY-4.0 IGO (first-pass: permits derivatives — confirm at the gate). Candidate catalog id: cat-agri-001.",
   "objective": "Produce a documentation datasheet for \"FAOSTAT\": a data dictionary, provenance + attribution, a license record, a Datasheet-for-Datasets writeup, Croissant metadata, and a small validation script. Documentation only — never host, transform, or republish the data.",
   "acceptanceCriteria": [

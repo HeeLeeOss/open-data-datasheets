@@ -13,7 +13,7 @@
   "urgent": false,
   "deliverable": "document",
   "tokenEstimate": "medium",
-  "status": "open",
+  "status": "review",
   "context": "Reference genome annotations; open terms, dense file formats reusers struggle with. Publisher: EMBL-EBI / Ensembl. Source license: Open (no restriction; Apache-2.0 code) (first-pass: permits derivatives — confirm at the gate). Candidate catalog id: cat-science-004.",
   "objective": "Produce a documentation datasheet for \"Ensembl genome annotation\": a data dictionary, provenance + attribution, a license record, a Datasheet-for-Datasets writeup, Croissant metadata, and a small validation script. Documentation only — never host, transform, or republish the data.",
   "acceptanceCriteria": [

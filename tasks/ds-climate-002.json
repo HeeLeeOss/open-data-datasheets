@@ -13,7 +13,7 @@
   "urgent": false,
   "deliverable": "document",
   "tokenEstimate": "medium",
-  "status": "open",
+  "status": "review",
   "context": "Flagship reanalysis; Copernicus licence permits derivatives + commercial use with attribution. Publisher: Copernicus Climate Change Service (C3S) / ECMWF. Source license: Copernicus licence (first-pass: permits derivatives — confirm at the gate). Candidate catalog id: cat-climate-002.",
   "objective": "Produce a documentation datasheet for \"ERA5 reanalysis\": a data dictionary, provenance + attribution, a license record, a Datasheet-for-Datasets writeup, Croissant metadata, and a small validation script. Documentation only — never host, transform, or republish the data.",
   "acceptanceCriteria": [

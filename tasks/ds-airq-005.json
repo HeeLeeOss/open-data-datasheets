@@ -13,7 +13,7 @@
   "urgent": false,
   "deliverable": "document",
   "tokenEstimate": "medium",
-  "status": "open",
+  "status": "review",
   "context": "Modelled global air-composition fields; Copernicus licence permits derivatives. Publisher: Copernicus Atmosphere Monitoring Service / ECMWF. Source license: Copernicus licence (first-pass: permits derivatives — confirm at the gate). Candidate catalog id: cat-airq-005.",
   "objective": "Produce a documentation datasheet for \"CAMS atmosphere monitoring (reanalysis/forecast)\": a data dictionary, provenance + attribution, a license record, a Datasheet-for-Datasets writeup, Croissant metadata, and a small validation script. Documentation only — never host, transform, or republish the data.",
   "acceptanceCriteria": [
